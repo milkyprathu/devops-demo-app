@@ -17,9 +17,6 @@ spec:
         app: devops-demo-app
 
     spec:
-      imagePullSecrets:
-        - name: dockerhub-secret
-
       containers:
         - name: devops-demo-app
           image: prathapmilky/devops-demo-app:latest
