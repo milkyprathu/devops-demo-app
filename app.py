@@ -8,7 +8,7 @@ def home():
     return """
     <html>
     <head>
-        <title>DevOps Demo Application</title>
+        <title>DevOps CI/CD SCM_Pool</title>
     </head>
     <body style="font-family: Arial; text-align: center; margin-top: 100px;">
         <h1>Welcome to DevOps Demo Application!</h1>
