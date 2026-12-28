@@ -29,7 +29,7 @@ pipeline {
         steps {
            withCredentials([
               usernamePassword(
-                  credentialsId: 'docker-credentials',
+                  credentialsId: 'dockerhub-credentials',
                   usernameVariable: 'USER',
                   passwordVariable: 'PASS'
               )
