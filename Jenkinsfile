@@ -48,7 +48,7 @@ pipeline {
        steps {
          withCredentials([
             sshUserPrivateKey(
-               credentialsId: 'kubernetes-ssh-key',
+               credentialsId: 'kubernets_ssh_key',
                keyFileVariable: 'SSH_KEY',
                usernameVariable: 'SSH_USER'
            )
