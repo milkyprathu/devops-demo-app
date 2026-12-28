@@ -13,7 +13,7 @@ pipeline {
      stage('git checkout') {
        steps {
          git branch: 'main',
-                url: url: 'https://github.com/milkyprathu/devops-demo-app.git'
+                url: 'https://github.com/milkyprathu/devops-demo-app.git'
        }
      }
 
