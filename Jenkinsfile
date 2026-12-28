@@ -55,8 +55,8 @@ pipeline {
         ]) {
             sh '''
                ssh -i "$SSH_KEY" -o StrictHostKeyChecking=no "$SSH_USER@$K8S_SERVER" "
-                kubectl apply -f ~/devops-demo-app/Kubernetes/deployment.yaml &&
-                kubectl apply -f ~/devops-demo-app/Kubernetes/service.yaml &&
+                kubectl apply -f ~/devops-demo-app/kubernetes/deployment.yaml &&
+                kubectl apply -f ~/devops-demo-app/kubernetes/service.yaml &&
                 kubectl set image deployment/devops-demo-app devops-demo-app=${DOCKER_IMAGE}:${DOCKER_TAG} &&
                 kubectl rollout status deployment/devops-demo-app &&
                 kubectl get services &&
