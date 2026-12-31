@@ -57,7 +57,7 @@ pipeline {
                kubectl apply -f ~/devops-demo-app/kubernetes/deployment.yaml &&
                kubectl apply -f ~/devops-demo-app/kubernetes/service.yaml &&
                kubectl set image deployment/devops-demo-app devops-demo-app=${DOCKER_IMAGE}:${DOCKER_TAG}  &&
-               kubectl rollout status deployment.yaml &&
+               kubectl rollout status deployment/devops-demo-app &&
                kubectl get service &&
                kubectl get pods"
                '''
