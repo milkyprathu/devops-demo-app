@@ -2,7 +2,7 @@ pipeline {
    agent any
 
    environment {
-      DOCKER_IMAGE = 'prathapmilky/devops-demo-app'
+      DOCKER_IMAGE = 'prathapmilky/devops_demo_app'
       DOCKER_TAG = "${BUILD_NUMBER}"
       K8S_SERVER = '13.207.57.152'
    }
@@ -54,8 +54,8 @@ pipeline {
             ]) {
                sh '''
                ssh -i "$SSH_KEY" -o StrictHostKeyChecking=no "$SSH_USER@$K8S_SERVER" "
-               kubectl apply -f ~/devops_demo_app/kubernetes/deployment.yaml &&
-               kubectl apply -f ~/devops_demo_app/kubernetes/service.yaml &&
+               kubectl apply -f ~/devops-demo-app/kubernetes/deployment.yaml &&
+               kubectl apply -f ~/devops-demo-app/kubernetes/service.yaml &&
                kubectl set image deployment/devops_demo_app devops_demo_app=${DOCKER_IMAGE}:${DOCKER_TAG}  &&
                kubectl rollout status deployment.yaml &&
                kubectl get service &&
