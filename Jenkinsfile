@@ -2,7 +2,7 @@ pipeline {
    agent any
 
    environment {
-      DOCKER_IMAGE = 'prathapmilky/devops_demo_app'
+      DOCKER_IMAGE = 'prathapmilky/devops-demo-app'
       DOCKER_TAG = "${BUILD_NUMBER}"
       K8S_SERVER = '13.207.57.152'
    }
